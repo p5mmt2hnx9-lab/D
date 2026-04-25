@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* ຕັ້ງຄ່າພື້ນຫຼັງ ແລະ ຟອນ */
+        body {
+            background: #050505;
+            color: #fff;
+            font-family: 'Segoe UI', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        /* ຕົວແຜງເມນູທີ່ມີໄຟແລ່ນອ້ອມ (Animated Border) */
+        .reg-box {
+            position: relative;
+            width: 300px;
+            padding: 3px;
+            background: linear-gradient(90deg, #ff004c, #00f2ff, #ff004c);
+            background-size: 200% 200%;
+            animation: move-fire 3s linear infinite;
+            border-radius: 20px;
+        }
+
+        @keyframes move-fire {
+            0% { background-position: 0% 50%; }
+            100% { background-position: 200% 50%; }
+        }
+
+        .container {
+            background: #0f0f0f;
+            border-radius: 18px;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            font-weight: bold;
+            font-size: 18px;
+            margin-bottom: 20px;
+            color: #00f2ff;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* ຟັງຊັນທີ່ຂະຫຍັບໄດ້ເວລາເປີດ (Interactive Items) */
+        .item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #1a1a1a;
+            padding: 12px 15px;
+            margin-bottom: 8px;
+            border-radius: 12px;
+            border: 1px solid #333;
+            transition: all 0.3s ease;
+        }
+
+        /* ເວລາກົດ Checkbox ໃຫ້ແຖບຂະຫຍັບ ແລະ ເຮືອງແສງ */
+        .item:has(input:checked) {
+            transform: translateX(10px);
+            border-color: #ff004c;
+            box-shadow: -5px 0 10px rgba(255, 0, 76, 0.4);
+        }
+
+        .item span { font-size: 13px; font-weight: 500; }
+
+        input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            accent-color: #ff004c;
+            cursor: pointer;
+        }
+
+        .footer-btn {
+            width: 100%;
+            padding: 12px;
+            margin-top: 15px;
+            background: transparent;
+            border: 1px solid #00f2ff;
+            color: #00f2ff;
+            border-radius: 10px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .footer-btn:hover {
+            background: #00f2ff;
+            color: #000;
+            box-shadow: 0 0 20px #00f2ff;
+        }
+    </style>
+</head>
+<body>
+
+<div class="reg-box">
+    <div class="container">
+        <div class="header">Ferd Regedit V.10</div>
+        
+        <div class="item"><span>AIMLOCK AUTO</span><input type="checkbox"></div>
+        <div class="item"><span>AUTO HEADSHOT</span><input type="checkbox"></div>
+        <div class="item"><span>DRAG ASSIST</span><input type="checkbox"></div>
+        <div class="item"><span>NO RECOIL 0%</span><input type="checkbox"></div>
+        <div class="item"><span>MAGIC BULLET</span><input type="checkbox"></div>
+        <div class="item"><span>SPEED HACK X2</span><input type="checkbox"></div>
+        <div class="item"><span>ANTENNA VIEW</span><input type="checkbox"></div>
+        <div class="item"><span>FPS OPTIMIZE</span><input type="checkbox"></div>
+        <div class="item"><span>ANTI-BAN PRO</span><input type="checkbox"></div>
+        <div class="item"><span>BYPASS SECURITY</span><input type="checkbox"></div>
+
+        <button class="footer-btn">ACTIVE REGEDIT</button>
+    </div>
+</div>
+
+</body>
+</html>
